@@ -1,0 +1,112 @@
+{
+  "arquivo_original": "d2video.mpq",
+  "caminho_relativo": "d2video.mpq",
+  "tamanho_original": 441697807,
+  "tamanho_fragmento": 26214400,
+  "numero_fragmentos": 17,
+  "fragmentos": [
+    {
+      "numero": 1,
+      "nome": "d2video1.mpq",
+      "tamanho": 26214400,
+      "hash": "f67f6ecc26e8b84d"
+    },
+    {
+      "numero": 2,
+      "nome": "d2video2.mpq",
+      "tamanho": 26214400,
+      "hash": "f1b8907fa99cca3c"
+    },
+    {
+      "numero": 3,
+      "nome": "d2video3.mpq",
+      "tamanho": 26214400,
+      "hash": "f014fe3b4e41b10f"
+    },
+    {
+      "numero": 4,
+      "nome": "d2video4.mpq",
+      "tamanho": 26214400,
+      "hash": "1fc438ef3e039398"
+    },
+    {
+      "numero": 5,
+      "nome": "d2video5.mpq",
+      "tamanho": 26214400,
+      "hash": "eacd798bdd62d492"
+    },
+    {
+      "numero": 6,
+      "nome": "d2video6.mpq",
+      "tamanho": 26214400,
+      "hash": "032ebe2ae034b6b7"
+    },
+    {
+      "numero": 7,
+      "nome": "d2video7.mpq",
+      "tamanho": 26214400,
+      "hash": "0a3d38509f019261"
+    },
+    {
+      "numero": 8,
+      "nome": "d2video8.mpq",
+      "tamanho": 26214400,
+      "hash": "a061585ad3005fa0"
+    },
+    {
+      "numero": 9,
+      "nome": "d2video9.mpq",
+      "tamanho": 26214400,
+      "hash": "ab7de9c0391c2070"
+    },
+    {
+      "numero": 10,
+      "nome": "d2video10.mpq",
+      "tamanho": 26214400,
+      "hash": "c970b6af275b8adb"
+    },
+    {
+      "numero": 11,
+      "nome": "d2video11.mpq",
+      "tamanho": 26214400,
+      "hash": "0ca82a82e114c615"
+    },
+    {
+      "numero": 12,
+      "nome": "d2video12.mpq",
+      "tamanho": 26214400,
+      "hash": "321f12b0ebea8ff2"
+    },
+    {
+      "numero": 13,
+      "nome": "d2video13.mpq",
+      "tamanho": 26214400,
+      "hash": "edf69150b671e612"
+    },
+    {
+      "numero": 14,
+      "nome": "d2video14.mpq",
+      "tamanho": 26214400,
+      "hash": "b54ddbe684bed3f9"
+    },
+    {
+      "numero": 15,
+      "nome": "d2video15.mpq",
+      "tamanho": 26214400,
+      "hash": "fe3d5e8e34f06bc9"
+    },
+    {
+      "numero": 16,
+      "nome": "d2video16.mpq",
+      "tamanho": 26214400,
+      "hash": "392cb9819f28a84e"
+    },
+    {
+      "numero": 17,
+      "nome": "d2video17.mpq",
+      "tamanho": 22267407,
+      "hash": "1173bc872d26320d"
+    }
+  ],
+  "hash_original": "7bf1bbcd6e73a415775444ff78e1bfcce83ca1af75c52b1f33998526e6e186b6"
+}
