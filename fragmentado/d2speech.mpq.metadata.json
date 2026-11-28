@@ -1,0 +1,52 @@
+{
+  "arquivo_original": "d2speech.mpq",
+  "caminho_relativo": "d2speech.mpq",
+  "tamanho_original": 163021838,
+  "tamanho_fragmento": 26214400,
+  "numero_fragmentos": 7,
+  "fragmentos": [
+    {
+      "numero": 1,
+      "nome": "d2speech1.mpq",
+      "tamanho": 26214400,
+      "hash": "5275fe20f3b198aa"
+    },
+    {
+      "numero": 2,
+      "nome": "d2speech2.mpq",
+      "tamanho": 26214400,
+      "hash": "8d95b715c9dbf559"
+    },
+    {
+      "numero": 3,
+      "nome": "d2speech3.mpq",
+      "tamanho": 26214400,
+      "hash": "19764506b3661028"
+    },
+    {
+      "numero": 4,
+      "nome": "d2speech4.mpq",
+      "tamanho": 26214400,
+      "hash": "ac25f12f60029dee"
+    },
+    {
+      "numero": 5,
+      "nome": "d2speech5.mpq",
+      "tamanho": 26214400,
+      "hash": "f71c4c05802dd752"
+    },
+    {
+      "numero": 6,
+      "nome": "d2speech6.mpq",
+      "tamanho": 26214400,
+      "hash": "393499fb145239b6"
+    },
+    {
+      "numero": 7,
+      "nome": "d2speech7.mpq",
+      "tamanho": 5735438,
+      "hash": "c7eeef6d3723a89d"
+    }
+  ],
+  "hash_original": "7a238f808be9fbc74da55c98dc629ab7fac9a4f40c537cec3c1b042fa45d211a"
+}
