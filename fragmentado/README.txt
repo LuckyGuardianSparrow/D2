@@ -1,0 +1,1 @@
+Os arquivos dessa pasta foram fragmentados devido o tamanho, após refragmenta-los é necessario copia os arquivos reconstruidos de volta para a pasta principal "d2"
