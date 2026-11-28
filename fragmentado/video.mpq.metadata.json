@@ -1,0 +1,63 @@
+{
+  "arquivo_original": "video.mpq.zip",
+  "tamanho_original": 218190881,
+  "tamanho_fragmento": 26214400,
+  "numero_fragmentos": 9,
+  "fragmentos": [
+    {
+      "numero": 1,
+      "nome": "video.mpq1.zip",
+      "tamanho": 26214400,
+      "hash": "9c69daf451dd0516"
+    },
+    {
+      "numero": 2,
+      "nome": "video.mpq2.zip",
+      "tamanho": 26214400,
+      "hash": "d4fa85404f03101d"
+    },
+    {
+      "numero": 3,
+      "nome": "video.mpq3.zip",
+      "tamanho": 26214400,
+      "hash": "ac802dbf509ef679"
+    },
+    {
+      "numero": 4,
+      "nome": "video.mpq4.zip",
+      "tamanho": 26214400,
+      "hash": "1e8063047f232a41"
+    },
+    {
+      "numero": 5,
+      "nome": "video.mpq5.zip",
+      "tamanho": 26214400,
+      "hash": "690030b5008a905a"
+    },
+    {
+      "numero": 6,
+      "nome": "video.mpq6.zip",
+      "tamanho": 26214400,
+      "hash": "9e048be71f32a01b"
+    },
+    {
+      "numero": 7,
+      "nome": "video.mpq7.zip",
+      "tamanho": 26214400,
+      "hash": "834cd577289577ba"
+    },
+    {
+      "numero": 8,
+      "nome": "video.mpq8.zip",
+      "tamanho": 26214400,
+      "hash": "91f55e5d3b57c72a"
+    },
+    {
+      "numero": 9,
+      "nome": "video.mpq9.zip",
+      "tamanho": 8475681,
+      "hash": "f3d8c5d15c628fa9"
+    }
+  ],
+  "hash_original": "3a03b69160c87a2bbe7060e05fed45a38825cbf7f7abd109d4acda0fdac9a4f8"
+}
