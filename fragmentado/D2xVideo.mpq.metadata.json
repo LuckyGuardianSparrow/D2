@@ -1,0 +1,40 @@
+{
+  "arquivo_original": "D2xVideo.mpq",
+  "caminho_relativo": "D2xVideo.mpq",
+  "tamanho_original": 110685575,
+  "tamanho_fragmento": 26214400,
+  "numero_fragmentos": 5,
+  "fragmentos": [
+    {
+      "numero": 1,
+      "nome": "D2xVideo1.mpq",
+      "tamanho": 26214400,
+      "hash": "1fd6b1d53a8946cd"
+    },
+    {
+      "numero": 2,
+      "nome": "D2xVideo2.mpq",
+      "tamanho": 26214400,
+      "hash": "551f5ba32f470940"
+    },
+    {
+      "numero": 3,
+      "nome": "D2xVideo3.mpq",
+      "tamanho": 26214400,
+      "hash": "c342149262856827"
+    },
+    {
+      "numero": 4,
+      "nome": "D2xVideo4.mpq",
+      "tamanho": 26214400,
+      "hash": "6a66f9f392c92cd3"
+    },
+    {
+      "numero": 5,
+      "nome": "D2xVideo5.mpq",
+      "tamanho": 5827975,
+      "hash": "4e0380dedc149196"
+    }
+  ],
+  "hash_original": "209c7a250e2117bac2720e40f0c3687549678cf5e993e5f74a6dbb2914c97591"
+}
