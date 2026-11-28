@@ -1,0 +1,40 @@
+{
+  "arquivo_original": "Patch_D2_TSW_3.43.mpq",
+  "caminho_relativo": "Patch_D2_TSW_3.43.mpq",
+  "tamanho_original": 128907656,
+  "tamanho_fragmento": 26214400,
+  "numero_fragmentos": 5,
+  "fragmentos": [
+    {
+      "numero": 1,
+      "nome": "Patch_D2_TSW_3.431.mpq",
+      "tamanho": 26214400,
+      "hash": "b7578fdc5c1a4680"
+    },
+    {
+      "numero": 2,
+      "nome": "Patch_D2_TSW_3.432.mpq",
+      "tamanho": 26214400,
+      "hash": "1975115f70ed2712"
+    },
+    {
+      "numero": 3,
+      "nome": "Patch_D2_TSW_3.433.mpq",
+      "tamanho": 26214400,
+      "hash": "195421f5f0466e4f"
+    },
+    {
+      "numero": 4,
+      "nome": "Patch_D2_TSW_3.434.mpq",
+      "tamanho": 26214400,
+      "hash": "e47391f8d1dd35d6"
+    },
+    {
+      "numero": 5,
+      "nome": "Patch_D2_TSW_3.435.mpq",
+      "tamanho": 24050056,
+      "hash": "37fb80e350fc3783"
+    }
+  ],
+  "hash_original": "f108cee78a071383229d6e1c0051748b25ef6a07c9a3156db73b69f6071e17a2"
+}
