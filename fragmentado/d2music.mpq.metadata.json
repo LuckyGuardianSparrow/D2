@@ -1,0 +1,94 @@
+{
+  "arquivo_original": "d2music.mpq",
+  "caminho_relativo": "d2music.mpq",
+  "tamanho_original": 345349632,
+  "tamanho_fragmento": 26214400,
+  "numero_fragmentos": 14,
+  "fragmentos": [
+    {
+      "numero": 1,
+      "nome": "d2music1.mpq",
+      "tamanho": 26214400,
+      "hash": "1f70d9ef6a4ca7a9"
+    },
+    {
+      "numero": 2,
+      "nome": "d2music2.mpq",
+      "tamanho": 26214400,
+      "hash": "098dc86a1cf611e5"
+    },
+    {
+      "numero": 3,
+      "nome": "d2music3.mpq",
+      "tamanho": 26214400,
+      "hash": "d5b8ff3432e7833f"
+    },
+    {
+      "numero": 4,
+      "nome": "d2music4.mpq",
+      "tamanho": 26214400,
+      "hash": "7c2a6cb26dabe757"
+    },
+    {
+      "numero": 5,
+      "nome": "d2music5.mpq",
+      "tamanho": 26214400,
+      "hash": "1cecdd53ebb638d0"
+    },
+    {
+      "numero": 6,
+      "nome": "d2music6.mpq",
+      "tamanho": 26214400,
+      "hash": "d92a93efbe0d194c"
+    },
+    {
+      "numero": 7,
+      "nome": "d2music7.mpq",
+      "tamanho": 26214400,
+      "hash": "4e12bf4ceb7bbf1d"
+    },
+    {
+      "numero": 8,
+      "nome": "d2music8.mpq",
+      "tamanho": 26214400,
+      "hash": "583d1f48399124d0"
+    },
+    {
+      "numero": 9,
+      "nome": "d2music9.mpq",
+      "tamanho": 26214400,
+      "hash": "dbf66d0d64f45735"
+    },
+    {
+      "numero": 10,
+      "nome": "d2music10.mpq",
+      "tamanho": 26214400,
+      "hash": "a826673ce37ce189"
+    },
+    {
+      "numero": 11,
+      "nome": "d2music11.mpq",
+      "tamanho": 26214400,
+      "hash": "be60953e28765884"
+    },
+    {
+      "numero": 12,
+      "nome": "d2music12.mpq",
+      "tamanho": 26214400,
+      "hash": "fa65d98ac6336c98"
+    },
+    {
+      "numero": 13,
+      "nome": "d2music13.mpq",
+      "tamanho": 26214400,
+      "hash": "b720b622e72d4dc7"
+    },
+    {
+      "numero": 14,
+      "nome": "d2music14.mpq",
+      "tamanho": 4562432,
+      "hash": "7acd58589c64f93e"
+    }
+  ],
+  "hash_original": "107da6ea2dcf822e272e48733e47d108a888e11066dab004cf101a6086a72ac9"
+}
