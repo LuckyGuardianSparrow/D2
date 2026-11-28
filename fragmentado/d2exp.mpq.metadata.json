@@ -1,0 +1,70 @@
+{
+  "arquivo_original": "d2exp.mpq",
+  "caminho_relativo": "d2exp.mpq",
+  "tamanho_original": 250156780,
+  "tamanho_fragmento": 26214400,
+  "numero_fragmentos": 10,
+  "fragmentos": [
+    {
+      "numero": 1,
+      "nome": "d2exp1.mpq",
+      "tamanho": 26214400,
+      "hash": "ce211cbe5a5a07bd"
+    },
+    {
+      "numero": 2,
+      "nome": "d2exp2.mpq",
+      "tamanho": 26214400,
+      "hash": "50dafa1101e253e7"
+    },
+    {
+      "numero": 3,
+      "nome": "d2exp3.mpq",
+      "tamanho": 26214400,
+      "hash": "07e139520b3dbb07"
+    },
+    {
+      "numero": 4,
+      "nome": "d2exp4.mpq",
+      "tamanho": 26214400,
+      "hash": "a5c2d78679830b58"
+    },
+    {
+      "numero": 5,
+      "nome": "d2exp5.mpq",
+      "tamanho": 26214400,
+      "hash": "8336f0d62cb91e46"
+    },
+    {
+      "numero": 6,
+      "nome": "d2exp6.mpq",
+      "tamanho": 26214400,
+      "hash": "b308cf9d11bd54da"
+    },
+    {
+      "numero": 7,
+      "nome": "d2exp7.mpq",
+      "tamanho": 26214400,
+      "hash": "0574698ee7e87842"
+    },
+    {
+      "numero": 8,
+      "nome": "d2exp8.mpq",
+      "tamanho": 26214400,
+      "hash": "7ba33257907d6651"
+    },
+    {
+      "numero": 9,
+      "nome": "d2exp9.mpq",
+      "tamanho": 26214400,
+      "hash": "143602811d6edad8"
+    },
+    {
+      "numero": 10,
+      "nome": "d2exp10.mpq",
+      "tamanho": 14227180,
+      "hash": "9e6eeb12f7b48109"
+    }
+  ],
+  "hash_original": "04e35bffeae8d9959042832055702f8b5b4567ca5505ff1df0cf3fd6d5beb6c2"
+}
